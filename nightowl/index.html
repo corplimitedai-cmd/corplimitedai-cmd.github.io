@@ -51,7 +51,6 @@
       --bg-deep: #050812;
       --bg-mid: #0b1224;
       --glass-bg: rgba(16, 24, 43, 0.62);
-      --glass-hi: rgba(255, 255, 255, 0.14);
       --glass-border: rgba(255, 255, 255, 0.16);
       --amber: #ffb830;
       --amber-soft: #ffd97d;
@@ -95,7 +94,6 @@
       box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
     }
 
-    /* Top Nav */
     header {
       position: sticky;
       top: 0;
@@ -139,7 +137,6 @@
     .nav-links a { color: var(--muted); font-weight: 500; }
     .nav-links a:hover { color: var(--text); text-decoration: none; }
 
-    /* Buttons */
     .btn {
       display: inline-flex;
       align-items: center;
@@ -167,7 +164,6 @@
     }
     .btn-sm { padding: 9px 16px; font-size: 0.86rem; border-radius: 12px; }
 
-    /* Hero */
     .hero {
       padding: 58px 0 40px;
       display: grid;
@@ -220,7 +216,6 @@
     }
     .trust-row span { display: inline-flex; align-items: center; gap: 6px; }
 
-    /* Interactive Demo Card */
     .demo-card { padding: 22px; }
     .demo-header {
       display: flex;
@@ -242,4 +237,447 @@
       height: 175px;
       border-radius: 20px;
       overflow: hidden;
-      background: linear-gradient(135deg, #1f2b47, #11192
+      background: linear-gradient(135deg, #1f2b47, #11192e);
+      border: 2px solid rgba(255, 255, 255, 0.25);
+      padding: 14px;
+      margin-bottom: 16px;
+    }
+    .phone-bar {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.72rem;
+      color: rgba(255,255,255,0.85);
+      margin-bottom: 18px;
+    }
+    .phone-apps {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+    .app-dot { height: 34px; border-radius: 10px; }
+    .phone-line {
+      height: 8px;
+      border-radius: 99px;
+      background: rgba(255,255,255,0.5);
+      margin-bottom: 8px;
+    }
+    .phone-line.short { width: 62%; background: rgba(255,255,255,0.28); }
+    #previewOverlay {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      transition: background-color 0.22s ease;
+    }
+    .preset-pills {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+    .preset-btn {
+      padding: 8px 6px;
+      border-radius: 12px;
+      background: rgba(255,255,255,0.06);
+      border: 1px solid rgba(255,255,255,0.14);
+      color: var(--text);
+      font-size: 0.76rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .preset-btn.active {
+      background: rgba(255, 184, 48, 0.22);
+      border-color: var(--amber);
+      color: var(--amber-soft);
+    }
+    .slider-group { margin-bottom: 10px; }
+    .slider-label {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.8rem;
+      color: var(--muted);
+      margin-bottom: 4px;
+    }
+    input[type="range"] { width: 100%; accent-color: var(--amber); cursor: pointer; }
+    .metrics-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-top: 12px;
+    }
+    .metric-box {
+      padding: 10px 12px;
+      border-radius: 14px;
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.1);
+    }
+    .metric-box small { display: block; color: var(--muted); font-size: 0.72rem; }
+    .metric-box strong { font-size: 1.05rem; color: var(--text); }
+
+    section { padding: 42px 0; }
+    .section-title {
+      font-size: clamp(1.45rem, 2.8vw, 2rem);
+      margin: 0 0 8px;
+      letter-spacing: -0.01em;
+    }
+    .section-sub { color: var(--muted); margin: 0 0 26px; max-width: 660px; }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+    .feature-card { padding: 22px; }
+    .feature-icon {
+      width: 42px;
+      height: 42px;
+      border-radius: 13px;
+      display: grid;
+      place-items: center;
+      font-size: 1.25rem;
+      margin-bottom: 14px;
+      background: rgba(255, 184, 48, 0.16);
+      border: 1px solid rgba(255, 184, 48, 0.35);
+    }
+    .feature-card h3 { margin: 0 0 8px; font-size: 1.05rem; }
+    .feature-card p { margin: 0; font-size: 0.92rem; color: var(--muted); }
+
+    .steps {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+    .step-card { padding: 22px; }
+    .step-num {
+      display: inline-grid;
+      place-items: center;
+      width: 30px;
+      height: 30px;
+      border-radius: 999px;
+      background: var(--amber);
+      color: #090d16;
+      font-weight: 800;
+      font-size: 0.86rem;
+      margin-bottom: 12px;
+    }
+    .step-card h3 { margin: 0 0 6px; font-size: 1rem; }
+    .step-card p { margin: 0; font-size: 0.9rem; color: var(--muted); }
+
+    .faq-list { display: grid; gap: 12px; }
+    details.glass { padding: 16px 20px; }
+    summary {
+      font-weight: 700;
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    summary::-webkit-details-marker { display: none; }
+    details p { margin: 10px 0 0; color: var(--muted); font-size: 0.93rem; }
+
+    .cta-banner {
+      padding: 34px 28px;
+      text-align: center;
+      background: linear-gradient(135deg, rgba(52, 211, 153, 0.16), rgba(255, 184, 48, 0.16)), var(--glass-bg);
+    }
+    .cta-banner h2 { margin: 0 0 10px; font-size: clamp(1.4rem, 3vw, 2rem); }
+    .cta-banner p { margin: 0 auto 22px; max-width: 560px; color: var(--muted); }
+
+    footer {
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      padding: 28px 0 44px;
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 14px;
+      align-items: center;
+    }
+    .footer-links { display: flex; flex-wrap: wrap; gap: 18px; }
+
+    @media (max-width: 860px) {
+      .hero { grid-template-columns: 1fr; padding-top: 34px; }
+      .grid-3, .steps { grid-template-columns: 1fr; }
+      .nav-links { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="#top">
+        <span class="brand-icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="#ffb830">
+            <path d="M5.5,4.2 L8.7,6.3 C9.7,5.8 10.8,5.6 12,5.6 C13.2,5.6 14.3,5.8 15.3,6.3 L18.5,4.2 L18.5,7.3 C19.8,8.8 20.4,10.8 20.1,13 C19.5,17.2 16.4,20.2 12,20.8 C7.6,20.2 4.5,17.2 3.9,13 C3.6,10.8 4.2,8.8 5.5,7.3 Z M8.8,9.8 C7.5,9.8 6.5,10.8 6.5,12.1 C6.5,13.4 7.5,14.4 8.8,14.4 C10.1,14.4 11.1,13.4 11.1,12.1 C11.1,10.8 10.1,9.8 8.8,9.8 Z M15.2,9.8 C13.9,9.8 12.9,10.8 12.9,12.1 C12.9,13.4 13.9,14.4 15.2,14.4 C16.5,14.4 17.5,13.4 17.5,12.1 C17.5,10.8 16.5,9.8 15.2,9.8 Z M12,14.2 L10.7,16.1 L13.3,16.1 Z"/>
+          </svg>
+        </span>
+        <span>Night Owl</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#features">Features</a>
+        <a href="#how-it-works">How It Works</a>
+        <a href="#faq">FAQ</a>
+        <a href="https://sites.google.com/view/nightowlapppolicy/home" target="_blank" rel="noopener">Privacy</a>
+      </nav>
+      <a class="btn btn-primary btn-sm" href="https://play.google.com/store/apps/details?id=com.corplimitedai.nightowl" target="_blank" rel="noopener">
+        Get on Google Play
+      </a>
+    </div>
+  </header>
+
+  <main id="top" class="container">
+    <section class="hero">
+      <div>
+        <span class="badge">● New Glass UI · Balanced 3000K Eye Shield</span>
+        <h1>Gentle <span class="gradient-text">Eye Protection</span> &amp; Screen Dimmer for Android</h1>
+        <p class="lead">
+          Night Owl dims your screen below standard hardware brightness and adds a soothing warm blue-light filter — complete with a one-tap Eye Protection button, home screen widget, gradual bedtime wind-down, and 20-20-20 eye rest reminders.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.corplimitedai.nightowl" target="_blank" rel="noopener">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M3,20.5V3.5C3,2.91 3.34,2.39 3.84,2.15L13.69,12L3.84,21.85C3.34,21.6 3,21.09 3,20.5M16.81,15.12L6.05,21.34L14.54,12.85L16.81,15.12M20.16,10.81C20.5,11.08 20.75,11.5 20.75,12C20.75,12.5 20.53,12.9 20.18,13.18L17.89,14.5L15.39,12L17.89,9.5L20.16,10.81M6.05,2.66L16.81,8.88L14.54,11.15L6.05,2.66Z"/>
+            </svg>
+            Download on Google Play
+          </a>
+          <a class="btn btn-glass" href="#features">Explore Features</a>
+        </div>
+        <div class="trust-row">
+          <span>✓ Free on Android 8.0+</span>
+          <span>✓ No Account Required</span>
+          <span>✓ Optional Overlay Permission</span>
+          <span>✓ Lightweight &amp; Battery-Friendly</span>
+        </div>
+      </div>
+
+      <div class="glass demo-card" aria-label="Interactive Screen Filter Demo">
+        <div class="demo-header">
+          <strong>Interactive Filter Preview</strong>
+          <span class="demo-pill" id="modeBadge">Eye Protection · 3000K</span>
+        </div>
+
+        <div class="phone-frame">
+          <div class="phone-bar">
+            <span>10:42 PM</span>
+            <span>5G · 92%</span>
+          </div>
+          <div class="phone-apps">
+            <div class="app-dot" style="background:#60a5fa"></div>
+            <div class="app-dot" style="background:#f472b6"></div>
+            <div class="app-dot" style="background:#34d399"></div>
+            <div class="app-dot" style="background:#a78bfa"></div>
+          </div>
+          <div class="phone-line"></div>
+          <div class="phone-line short"></div>
+          <div id="previewOverlay"></div>
+        </div>
+
+        <div class="preset-pills">
+          <button type="button" class="preset-btn active" data-preset="eye">Eye Care</button>
+          <button type="button" class="preset-btn" data-preset="reading">Reading</button>
+          <button type="button" class="preset-btn" data-preset="evening">Evening</button>
+          <button type="button" class="preset-btn" data-preset="bedtime">Bedtime</button>
+        </div>
+
+        <div class="slider-group">
+          <div class="slider-label">
+            <span>Brightness Dimmer</span>
+            <strong id="brightVal">65%</strong>
+          </div>
+          <input id="brightRange" type="range" min="10" max="100" value="65" aria-label="Brightness Dimmer">
+        </div>
+
+        <div class="slider-group">
+          <div class="slider-label">
+            <span>Warmth Tint</span>
+            <strong id="warmthVal">55%</strong>
+          </div>
+          <input id="warmthRange" type="range" min="0" max="100" value="55" aria-label="Warmth Tint">
+        </div>
+
+        <div class="metrics-row">
+          <div class="metric-box">
+            <small>Est. Blue-Light Shield</small>
+            <strong id="shieldMetric">~42%</strong>
+          </div>
+          <div class="metric-box">
+            <small>Apparent Color Temp</small>
+            <strong id="kelvinMetric">4575K</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="features">
+      <h2 class="section-title">Designed for Late-Night Reading &amp; Eye Comfort</h2>
+      <p class="section-sub">Everything you need for softer, glare-free viewing — crafted in a modern frosted glass interface.</p>
+
+      <div class="grid-3">
+        <article class="glass feature-card">
+          <div class="feature-icon" aria-hidden="true">👁️</div>
+          <h3>One-Tap Eye Protection (3000K)</h3>
+          <p>Instantly activate a balanced 3000K warm shield calibrated to soften harsh blue glare while keeping text sharp and readable.</p>
+        </article>
+
+        <article class="glass feature-card">
+          <div class="feature-icon" aria-hidden="true">🌙</div>
+          <h3>Ultra-Low Brightness Dimmer</h3>
+          <p>Go dimmer than Android’s built-in minimum brightness slider — with calibrated optical alpha so your screen never accidentally blacks out.</p>
+        </article>
+
+        <article class="glass feature-card">
+          <div class="feature-icon" aria-hidden="true">⏱️</div>
+          <h3>Background 20-20-20 Eye Rest</h3>
+          <p>Follow the optometrist-recommended 20-20-20 habit with gentle 20-minute break reminders that keep running even when you switch apps.</p>
+        </article>
+
+        <article class="glass feature-card">
+          <div class="feature-icon" aria-hidden="true">🕒</div>
+          <h3>Gradual 15m Bedtime Wind-Down</h3>
+          <p>Schedule your filter daily and let Night Owl smoothly ease dimming and warmth in over 15 minutes instead of snapping abruptly.</p>
+        </article>
+
+        <article class="glass feature-card">
+          <div class="feature-icon" aria-hidden="true">📱</div>
+          <h3>Home Widget &amp; Quick Settings Tile</h3>
+          <p>Toggle Eye Protection directly from your home screen glass widget, Android Quick Settings tile, or cycle presets right from the notification.</p>
+        </article>
+
+        <article class="glass feature-card">
+          <div class="feature-icon" aria-hidden="true">🎨</div>
+          <h3>6 Calibrated Filter Modes + Custom</h3>
+          <p>Choose Eye Protection, Amber, Candlelight, Ruby, Forest, or Pure Dimmer — and save your own custom preset with one tap.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="how-it-works">
+      <h2 class="section-title">How Night Owl Works</h2>
+      <p class="section-sub">Simple, transparent, and respectful of your device settings.</p>
+      <div class="steps">
+        <div class="glass step-card">
+          <span class="step-num">1</span>
+          <h3>Preview Without Pressure</h3>
+          <p>Open Night Owl and test Eye Protection, color temperatures, presets, and the 20-20-20 timer immediately — no forced permission redirects.</p>
+        </div>
+        <div class="glass step-card">
+          <span class="step-num">2</span>
+          <h3>Enable Overlay When Ready</h3>
+          <p>When you want the filter applied across other apps, allow “Display over other apps” once in Android Settings.</p>
+        </div>
+        <div class="glass step-card">
+          <span class="step-num">3</span>
+          <h3>Control From Anywhere</h3>
+          <p>Pause for 15 minutes, cycle presets from the notification bar, or toggle instantly from your Quick Settings tile and home widget.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq">
+      <h2 class="section-title">Frequently Asked Questions</h2>
+      <p class="section-sub">Quick answers about permissions, privacy, and compatibility.</p>
+      <div class="faq-list">
+        <details class="glass" open>
+          <summary>Why does Night Owl ask for “Display over other apps” permission? <span>+</span></summary>
+          <p>Android requires the overlay permission to draw a translucent dimming and warm color filter on top of other apps. Permission is completely optional — you can preview settings and use the 20-20-20 Eye Rest timer without granting it.</p>
+        </details>
+        <details class="glass">
+          <summary>Does Night Owl read my screen or collect personal data? <span>+</span></summary>
+          <p>No. Night Owl’s screen overlay is non-touchable and never reads, records, or transmits your screen contents. Your filter preferences, schedules, and custom presets stay strictly on your device.</p>
+        </details>
+        <details class="glass">
+          <summary>Can I temporarily pause the filter when viewing photos or installing apps? <span>+</span></summary>
+          <p>Yes! Tap <strong>Pause 15m</strong> in the app or directly in the persistent notification to pause the filter temporarily and resume automatically after 15 minutes.</p>
+        </details>
+        <details class="glass">
+          <summary>Which Android devices are supported? <span>+</span></summary>
+          <p>Night Owl supports phones, tablets, and foldables running Android 8.0 (Oreo) through Android 16+, with an adaptive 2-column tablet layout.</p>
+        </details>
+      </div>
+    </section>
+
+    <section>
+      <div class="glass cta-banner">
+        <h2>Give Your Eyes a Break Tonight</h2>
+        <p>Download <strong>Night Owl: Screen Dimmer</strong> free on Google Play and experience gentle 3000K Eye Protection in seconds.</p>
+        <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.corplimitedai.nightowl" target="_blank" rel="noopener">
+          Download Night Owl on Google Play
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>© 2026 CorplimitedAI · Night Owl: Screen Dimmer</div>
+      <div class="footer-links">
+        <a href="https://play.google.com/store/apps/details?id=com.corplimitedai.nightowl" target="_blank" rel="noopener">Google Play</a>
+        <a href="https://sites.google.com/view/nightowlapppolicy/home" target="_blank" rel="noopener">Privacy Policy</a>
+        <a href="https://corplimitedai-cmd.github.io/app-ads.txt" target="_blank" rel="noopener">app-ads.txt</a>
+        <a href="mailto:corplimitedai@gmail.com">corplimitedai@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const presets = {
+      eye:     { name: "Eye Protection · 3000K", b: 65, w: 55, rgb: [255, 196, 102], block: 0.72, kelvin: 3000 },
+      reading: { name: "Reading · Candlelight",  b: 60, w: 50, rgb: [255, 128, 20],  block: 0.85, kelvin: 2200 },
+      evening: { name: "Evening · Amber",        b: 45, w: 70, rgb: [255, 180, 0],   block: 0.80, kelvin: 2700 },
+      bedtime: { name: "Bedtime · Ruby",         b: 25, w: 85, rgb: [255, 42, 12],   block: 0.92, kelvin: 1800 }
+    };
+
+    let current = presets.eye;
+    const overlay = document.getElementById("previewOverlay");
+    const brightRange = document.getElementById("brightRange");
+    const warmthRange = document.getElementById("warmthRange");
+    const brightVal = document.getElementById("brightVal");
+    const warmthVal = document.getElementById("warmthVal");
+    const shieldMetric = document.getElementById("shieldMetric");
+    const kelvinMetric = document.getElementById("kelvinMetric");
+    const modeBadge = document.getElementById("modeBadge");
+
+    function renderPreview() {
+      const b = Number(brightRange.value);
+      const w = Number(warmthRange.value);
+      brightVal.textContent = b + "%";
+      warmthVal.textContent = w + "%";
+
+      const dimAlpha = ((100 - b) / 100) * 0.72;
+      const tintAlpha = (w / 100) * 0.42;
+      const combined = Math.min(1 - (1 - dimAlpha) * (1 - tintAlpha), 205 / 255);
+      const tintWeight = combined > 0 ? Math.min(tintAlpha / combined, 1) : 0;
+
+      const r = Math.round(current.rgb[0] * tintWeight);
+      const g = Math.round(current.rgb[1] * tintWeight);
+      const bl = Math.round(current.rgb[2] * tintWeight);
+      overlay.style.backgroundColor = `rgba(${r}, ${g}, ${bl}, ${combined.toFixed(3)})`;
+
+      const reduction = Math.min(92, Math.round((w / 100) * current.block * 80 + ((100 - b) / 100) * 30));
+      const kelvin = Math.round(6500 - (6500 - current.kelvin) * (w / 100));
+      shieldMetric.textContent = "~" + reduction + "%";
+      kelvinMetric.textContent = kelvin + "K";
+    }
+
+    document.querySelectorAll(".preset-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".preset-btn").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        current = presets[btn.dataset.preset];
+        brightRange.value = current.b;
+        warmthRange.value = current.w;
+        modeBadge.textContent = current.name;
+        renderPreview();
+      });
+    });
+
+    brightRange.addEventListener("input", renderPreview);
+    warmthRange.addEventListener("input", renderPreview);
+    renderPreview();
+  </script>
+</body>
+</html>
