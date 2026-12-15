@@ -3,26 +3,243 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Night Owl: Screen Dimmer &amp; Eye Protection</title>
+  <title>Night Owl: Screen Dimmer &amp; Eye Protection App for Android</title>
+  <meta name="description" content="Night Owl is a free Android screen dimmer and 3000K blue-light eye protection filter with glass UI, home screen widget, 20-20-20 eye rest reminders, and gradual bedtime wind-down.">
+  <meta name="keywords" content="Night Owl, screen dimmer Android, eye protection app, blue light filter, 3000K warm filter, night mode screen dimmer, 20-20-20 eye rest timer, CorplimitedAI">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://corplimitedai-cmd.github.io/nightowl/">
+
+  <!-- Open Graph / Social Preview -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Night Owl: Screen Dimmer &amp; Eye Protection for Android">
+  <meta property="og:description" content="One-tap 3000K Eye Protection, smooth screen dimmer, 20-20-20 eye rest reminders, and bedtime schedule in a sleek glass UI.">
+  <meta property="og:url" content="https://corplimitedai-cmd.github.io/nightowl/">
+  <meta property="og:site_name" content="Night Owl by CorplimitedAI">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Night Owl: Screen Dimmer &amp; Eye Protection">
+  <meta name="twitter:description" content="Dim your Android screen below minimum brightness with a warm 3000K eye comfort filter.">
+  <meta name="theme-color" content="#060913">
+
+  <!-- Structured Data for Google Search -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Night Owl: Screen Dimmer",
+    "operatingSystem": "Android 8.0+",
+    "applicationCategory": "UtilitiesApplication",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "CorplimitedAI",
+      "email": "corplimitedai@gmail.com",
+      "url": "https://corplimitedai-cmd.github.io/nightowl/"
+    },
+    "downloadUrl": "https://play.google.com/store/apps/details?id=com.corplimitedai.nightowl",
+    "installUrl": "https://play.google.com/store/apps/details?id=com.corplimitedai.nightowl",
+    "url": "https://corplimitedai-cmd.github.io/nightowl/",
+    "description": "Dim your Android screen below hardware limits, apply a gentle 3000K Eye Protection blue-light filter, schedule gradual bedtime wind-down, and stay comfortable with 20-20-20 eye rest reminders."
+  }
+  </script>
+
   <style>
-    body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: #060913; color: #f8fafc; display: flex; justify-content: center; padding: 40px 20px; }
-    main { max-width: 640px; background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.16); border-radius: 20px; padding: 28px; }
-    h1 { margin-top: 0; color: #ffb830; }
-    p, li { color: #cbd5e1; line-height: 1.6; }
-    a { color: #34d399; }
-  </style>
-</head>
-<body>
-  <main>
-    <h1>Night Owl: Screen Dimmer</h1>
-    <p>Dim your screen, apply a warm 3000K Eye Protection filter, and schedule softer evening viewing on Android.</p>
-    <ul>
-      <li>One-tap Eye Protection (3000K warm filter) &amp; Home Screen Widget</li>
-      <li>Adjustable brightness dimmer, warmth tint &amp; custom presets</li>
-      <li>Automatic daily schedule with gradual 15-minute wind-down</li>
-      <li>20-20-20 Eye Rest reminders</li>
-    </ul>
-    <p>Support: <a href="mailto:corplimitedai@gmail.com">corplimitedai@gmail.com</a> · <a href="https://sites.google.com/view/nightowlapppolicy/home">Privacy Policy</a></p>
-  </main>
-</body>
-</html>
+    :root {
+      --bg-deep: #050812;
+      --bg-mid: #0b1224;
+      --glass-bg: rgba(16, 24, 43, 0.62);
+      --glass-hi: rgba(255, 255, 255, 0.14);
+      --glass-border: rgba(255, 255, 255, 0.16);
+      --amber: #ffb830;
+      --amber-soft: #ffd97d;
+      --emerald: #34d399;
+      --text: #f8fafc;
+      --muted: #9fb0c9;
+      --radius: 22px;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(620px 620px at 88% 6%, rgba(255, 184, 48, 0.22), transparent 65%),
+        radial-gradient(580px 580px at 10% 38%, rgba(79, 70, 229, 0.20), transparent 65%),
+        radial-gradient(560px 560px at 85% 84%, rgba(20, 184, 166, 0.16), transparent 65%),
+        linear-gradient(180deg, var(--bg-deep) 0%, var(--bg-mid) 55%, #070c18 100%);
+      background-attachment: fixed;
+      line-height: 1.6;
+    }
+
+    a { color: var(--emerald); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .container {
+      width: 100%;
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    .glass {
+      background: linear-gradient(135deg, rgba(255,255,255,0.11), rgba(255,255,255,0.03)), var(--glass-bg);
+      border: 1px solid var(--glass-border);
+      border-radius: var(--radius);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+    }
+
+    /* Top Nav */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      background: rgba(5, 8, 18, 0.72);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 14px 0;
+      gap: 16px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 800;
+      font-size: 1.15rem;
+      color: var(--text);
+      text-decoration: none;
+    }
+    .brand-icon {
+      width: 38px;
+      height: 38px;
+      border-radius: 12px;
+      display: grid;
+      place-items: center;
+      background: linear-gradient(135deg, rgba(255,184,48,0.28), rgba(255,255,255,0.06));
+      border: 1px solid rgba(255, 184, 48, 0.45);
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      font-size: 0.92rem;
+    }
+    .nav-links a { color: var(--muted); font-weight: 500; }
+    .nav-links a:hover { color: var(--text); text-decoration: none; }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 13px 22px;
+      border-radius: 14px;
+      font-weight: 700;
+      font-size: 0.96rem;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: transform 0.16s ease, box-shadow 0.16s ease, background 0.16s ease;
+      text-decoration: none !important;
+    }
+    .btn:hover { transform: translateY(-1px); }
+    .btn-primary {
+      background: linear-gradient(135deg, var(--amber), #ff9500);
+      color: #090d16;
+      box-shadow: 0 10px 28px rgba(255, 184, 48, 0.30);
+    }
+    .btn-glass {
+      background: rgba(255, 255, 255, 0.08);
+      border-color: rgba(255, 255, 255, 0.22);
+      color: var(--text);
+    }
+    .btn-sm { padding: 9px 16px; font-size: 0.86rem; border-radius: 12px; }
+
+    /* Hero */
+    .hero {
+      padding: 58px 0 40px;
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 32px;
+      align-items: center;
+    }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--emerald);
+      background: rgba(52, 211, 153, 0.14);
+      border: 1px solid rgba(52, 211, 153, 0.4);
+      margin-bottom: 16px;
+    }
+    h1 {
+      margin: 0 0 14px;
+      font-size: clamp(2rem, 4.3vw, 3.15rem);
+      line-height: 1.14;
+      letter-spacing: -0.02em;
+    }
+    .gradient-text {
+      background: linear-gradient(90deg, #ffd97d, #ffb830, #34d399);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .hero p.lead {
+      font-size: 1.08rem;
+      color: var(--muted);
+      margin: 0 0 26px;
+      max-width: 560px;
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+    .trust-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+    .trust-row span { display: inline-flex; align-items: center; gap: 6px; }
+
+    /* Interactive Demo Card */
+    .demo-card { padding: 22px; }
+    .demo-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 14px;
+    }
+    .demo-pill {
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(52, 211, 153, 0.18);
+      color: var(--emerald);
+      border: 1px solid rgba(52, 211, 153, 0.45);
+    }
+    .phone-frame {
+      position: relative;
+      height: 175px;
+      border-radius: 20px;
+      overflow: hidden;
+      background: linear-gradient(135deg, #1f2b47, #11192
