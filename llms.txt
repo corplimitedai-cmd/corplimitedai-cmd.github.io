@@ -1,0 +1,31 @@
+# CorplimitedAI — Love for PDF Apps
+
+> Privacy-first, 100% on-device PDF scanner, converter, and utility apps for iOS, iPadOS, and Android.
+
+## Scan to PDF: Image & Doc Maker (iOS & iPadOS)
+- Website: https://corplimitedai-cmd.github.io/scan-to-pdf-ios/
+- App Store: https://apps.apple.com/app/id6844472620
+- Platforms: iPhone and iPad (iOS / iPadOS)
+- Pricing: Free to use; optional Pro upgrade — Monthly Pass ($0.99/mo), Yearly Pass ($3.99/yr), Lifetime Access ($5.99 one-time)
+- Privacy: 100% on-device processing; no user account or login required; no document uploads.
+- Key Features:
+  - Camera document scanner with automatic edge detection and perspective correction
+  - Photos (JPG, PNG, HEIC) to PDF converter with A4, Letter, and Auto-Fit layouts
+  - Precision manual quad crop and Magic Color, Grayscale, and B&W filters
+  - Merge multiple PDFs from Files, App History, or camera scans
+  - On-device OCR text detection and editing, page reordering/rotation, custom watermarks
+  - Password protect (encrypt) and unlock PDFs locally
+  - Built-in PDF history and Quick Preview
+- Privacy Policy & Support: https://corplimitedai-cmd.github.io/scan-to-pdf-legal/
+- Terms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
+
+## Image to PDF - Love for PDF (Android)
+- Website: https://corplimitedai-cmd.github.io/
+- Google Play: https://play.google.com/store/apps/details?id=com.companylimitedai.imagetopdfconverter
+- Platforms: Android 8.0+ (phones, tablets, foldables)
+- Privacy: 100% offline on-device processing; no forced watermarks; no account required.
+- Key Features: Photos & camera scanner to PDF, smart PDF compression, merge/split/organize pages, offline OCR text extraction, password lock/unlock, signatures, watermarks.
+
+## Other Apps & Links
+- Night Owl App: https://corplimitedai-cmd.github.io/nightowl/
+- Contact / Support: corplimitedai@gmail.com
