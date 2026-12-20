@@ -1,8 +1,8 @@
-# CorplimitedAI — Love for PDF Apps
+# CorplimitedAI Apps
 
-> Privacy-first, 100% on-device PDF scanner, converter, and utility apps for iOS, iPadOS, and Android.
+> Privacy-first, on-device utility apps for iOS, iPadOS, and Android by CorplimitedAI.
 
-## Scan to PDF: Image & Doc Maker (iOS & iPadOS)
+## Scan to PDF: Image & Doc Maker — Love for PDF (iOS & iPadOS)
 - Website: https://corplimitedai-cmd.github.io/scan-to-pdf-ios/
 - App Store: https://apps.apple.com/app/id6844472620
 - Platforms: iPhone and iPad (iOS / iPadOS)
@@ -23,9 +23,34 @@
 - Website: https://corplimitedai-cmd.github.io/
 - Google Play: https://play.google.com/store/apps/details?id=com.companylimitedai.imagetopdfconverter
 - Platforms: Android 8.0+ (phones, tablets, foldables)
-- Privacy: 100% offline on-device processing; no forced watermarks; no account required.
-- Key Features: Photos & camera scanner to PDF, smart PDF compression, merge/split/organize pages, offline OCR text extraction, password lock/unlock, signatures, watermarks.
+- Pricing: Free to download on Google Play
+- Privacy: 100% offline on-device processing; no forced watermarks; no account or login required.
+- Key Features:
+  - Photos & camera document scanner to PDF (A4, Letter, Legal, Fit-to-Image)
+  - Smart PDF compression (Low, Balanced, Strong presets with before/after savings)
+  - Merge, split, rotate, reorder, crop, and organize PDF pages
+  - Offline OCR text extraction from photos, receipts, notes, and scanned pages
+  - Password lock/unlock, custom watermarks, page numbers, stamps, and signatures
+  - Quick PDF viewer, Share-In from Gallery/WhatsApp, and adaptive Light & Dark frosted glass themes
+- Privacy Policy: https://sites.google.com/view/privacy-policy-for-loveforpdf/home
 
-## Other Apps & Links
-- Night Owl App: https://corplimitedai-cmd.github.io/nightowl/
-- Contact / Support: corplimitedai@gmail.com
+## Night Owl: Screen Dimmer & Eye Protection (Android)
+- Website: https://corplimitedai-cmd.github.io/nightowl/
+- Google Play: https://play.google.com/store/apps/details?id=com.corplimitedai.nightowl
+- Platforms: Android 8.0+ (phones, tablets, foldables)
+- Pricing: Free to download on Google Play
+- Privacy: Non-touchable overlay that never reads, records, or transmits screen contents; all presets and schedules stay on-device.
+- Key Features:
+  - One-tap 3000K Eye Protection warm blue-light filter
+  - Ultra-low brightness screen dimmer below standard hardware minimum
+  - Background 20-20-20 eye rest reminders
+  - Gradual 15-minute bedtime wind-down daily schedule
+  - Home screen widget, Android Quick Settings tile, and 15-minute pause from notification
+  - 6 calibrated filter modes (Eye Protection, Amber, Candlelight, Ruby, Forest, Pure Dimmer) + custom presets
+- Privacy Policy: https://sites.google.com/view/nightowlapppolicy/home
+
+## Publisher & Contact
+- Developer: CorplimitedAI
+- Website: https://corplimitedai-cmd.github.io/
+- Email: corplimitedai@gmail.com
+- app-ads.txt: https://corplimitedai-cmd.github.io/app-ads.txt
