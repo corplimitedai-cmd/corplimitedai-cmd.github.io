@@ -5,7 +5,7 @@
 ## FreeUp: Clean Storage & Photos (iOS & iPadOS)
 - Website: https://corplimitedai-cmd.github.io/freeup/
 - Platforms: iPhone and iPad (iOS / iPadOS)
-- Pricing: Free to use; optional FreeUp Pro upgrade — Monthly Pro ($1.99/mo), Yearly Pro ($9.99/yr with 7-day free trial), Lifetime Pro ($19.99 one-time); Family Shareable
+- Pricing: Free to use; optional FreeUp Pro upgrade — Monthly Pro ($0.99/mo), Yearly Pro ($3.99/yr with 7-day free trial), Lifetime Pro ($5.99 one-time); Family Shareable
 - Privacy: 100% on-device storage analysis, Vision AI similarity/blur scoring, media compression, and contacts/calendar cleanup; no cloud uploads and no account required.
 - Key Features:
   - Live Storage Breakdown across Photos, Videos, Screenshots, Screen Recordings, Live Photos, and Apps
