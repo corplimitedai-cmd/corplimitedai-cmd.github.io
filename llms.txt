@@ -2,6 +2,22 @@
 
 > Privacy-first, on-device utility apps for iOS, iPadOS, and Android by CorplimitedAI.
 
+## FreeUp: Clean Storage & Photos (iOS & iPadOS)
+- Website: https://corplimitedai-cmd.github.io/freeup/
+- Platforms: iPhone and iPad (iOS / iPadOS)
+- Pricing: Free to use; optional FreeUp Pro upgrade — Monthly Pro ($1.99/mo), Yearly Pro ($9.99/yr with 7-day free trial), Lifetime Pro ($19.99 one-time); Family Shareable
+- Privacy: 100% on-device storage analysis, Vision AI similarity/blur scoring, media compression, and contacts/calendar cleanup; no cloud uploads and no account required.
+- Key Features:
+  - Live Storage Breakdown across Photos, Videos, Screenshots, Screen Recordings, Live Photos, and Apps
+  - On-device Vision AI Smart Categories (Similar Photos with Best Shot auto-kept, Blurry & Dark, Screenshots with Smart Document Guard, Large Videos, Screen Recordings)
+  - Swipe Cleaner Studio (swipe left to trash, swipe right to keep, undo history, Safe Queue & Auto-Delete modes)
+  - Size-Ranked Storage Gallery (Largest ↔ Smallest sort, inline video & animated GIF preview)
+  - Photo & 4K Video Compressor (save up to 70% space while keeping memories sharp)
+  - Contacts & Calendar Cleaner (duplicate contact merger, incomplete contact cleanup, vCard backup, past/spam calendar event removal)
+  - Safe Trash review with native iOS deletion confirmation and 30-day recovery in Apple Photos' Recently Deleted
+- Privacy Policy & Support: https://corplimitedai-cmd.github.io/freeup/privacy/
+- Terms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
+
 ## Scan to PDF: Image & Doc Maker — Love for PDF (iOS & iPadOS)
 - Website: https://corplimitedai-cmd.github.io/scan-to-pdf-ios/
 - App Store: https://apps.apple.com/app/id6844472620
