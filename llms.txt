@@ -2,6 +2,23 @@
 
 > Privacy-first, on-device utility apps for iOS, iPadOS, and Android by CorplimitedAI.
 
+## PennyUp: Quick Expense Budget (iOS & iPadOS)
+- Website: https://corplimitedai-cmd.github.io/dailyexpense/
+- Platforms: iPhone and iPad (iOS / iPadOS)
+- Pricing: Free to use (ad-supported); optional PennyUp Pro upgrade — Monthly Pro ($0.99/mo), Yearly Pro ($3.99/yr with 7-day free trial), Lifetime Pro ($5.99 one-time); Family Shareable
+- Privacy: 100% on-device SwiftData ledger, offline Vision receipt OCR, and local PDF/CSV bank statement analysis; no account required and financial data never leaves your device unless you explicitly export a backup.
+- Key Features:
+  - 2-second amount-first Quick Add keypad, Home Screen & Lock Screen widgets, Control Center shortcuts, and Siri App Intents
+  - Custom Monthly Salary Day Cycles (1st–31st) so Today, Analytics, and History calculate totals from payday to payday
+  - 2-column Bento Grid & Swipeable List views with 1-tap category picker and undoable deletion
+  - Offline Receipt Camera OCR (auto-fills total amount, merchant name, date, and category using Apple Vision)
+  - Recurring Bills & Subscriptions manager with automatic due-date logging and monthly fixed-cost estimates
+  - Smart Bank Statement Analyzer (import PDF, CSV, or TXT statements locally for instant categories, graphs, and insights)
+  - Multi-currency support (160+ world currencies), 12 languages (including RTL Arabic & Urdu), and 8 designer themes
+  - Full JSON & CSV backup/restore to Google Drive, iCloud Drive, or Files with duplicate-safe Merge mode
+- Privacy Policy & Support: https://corplimitedai-cmd.github.io/dailyexpense/privacy/
+- Terms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
+
 ## FreeUp: Clean Storage & Photos (iOS & iPadOS)
 - Website: https://corplimitedai-cmd.github.io/freeup/
 - Platforms: iPhone and iPad (iOS / iPadOS)
@@ -18,13 +35,12 @@
 - Privacy Policy & Support: https://corplimitedai-cmd.github.io/freeup/privacy/
 - Terms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 
-## LoveforPDF: Scan to PDF Maker (iOS & iPadOS)
-- Also known as: LoveforPDF, Love for PDF, Scan to PDF: Image & Doc Maker
+## Scan to PDF: Image & Doc Maker — Love for PDF (iOS & iPadOS)
 - Website: https://corplimitedai-cmd.github.io/scan-to-pdf-ios/
 - App Store: https://apps.apple.com/app/id6844472620
-- Platforms: iPhone and iPad (iOS 17+ / iPadOS 17+)
-- Pricing: Free to use; optional honest Pro upgrade — Monthly Pass ($0.99/mo), Yearly Pass ($3.99/yr), or Lifetime Access ($5.99 one-time). No weekly subscriptions.
-- Privacy: 100% on-device document processing; no user account or login required; scanned documents and photos never leave the device.
+- Platforms: iPhone and iPad (iOS / iPadOS)
+- Pricing: Free to use; optional Pro upgrade — Monthly Pass ($0.99/mo), Yearly Pass ($3.99/yr), Lifetime Access ($5.99 one-time)
+- Privacy: 100% on-device processing; no user account or login required; no document uploads.
 - Key Features:
   - Camera document scanner with automatic edge detection and perspective correction
   - Photos (JPG, PNG, HEIC) to PDF converter with A4, Letter, and Auto-Fit layouts

@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PennyUp – Quick Expense Budget, Salary Cycle &amp; Receipt OCR</title>
+  <meta name="description" content="Track daily expenses in 2 seconds with salary-day cycles, offline receipt OCR, recurring bills, multi-currency analytics, and Google Drive backups — 100% private on iPhone &amp; iPad.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://corplimitedai-cmd.github.io/dailyexpense/">
+  <meta name="theme-color" content="#060f0c">
+  <style>
+    :root {
+      --bg-deep: #060f0c;
+      --bg-mid: #0a1914;
+      --glass-bg: rgba(14, 30, 24, 0.74);
+      --glass-border: rgba(255, 255, 255, 0.14);
+      --emerald: #10ba85;
+      --teal: #14b8a6;
+      --gold: #eab308;
+      --text: #f5fbf8;
+      --muted: #9cb9ae;
+      --radius: 20px;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Inter, sans-serif;
+      color: var(--text);
+      line-height: 1.65;
+      background:
+        radial-gradient(640px 640px at 88% 8%, rgba(16, 186, 133, 0.22), transparent 65%),
+        radial-gradient(560px 560px at 12% 45%, rgba(20, 184, 166, 0.16), transparent 65%),
+        linear-gradient(180deg, var(--bg-deep) 0%, var(--bg-mid) 55%, #07130f 100%);
+      background-attachment: fixed;
+    }
+    a { color: #5eead4; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .container { max-width: 960px; margin: 0 auto; padding: 28px 20px 64px; }
+    header {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 14px 20px; border-radius: 18px;
+      background: var(--glass-bg); border: 1px solid var(--glass-border);
+      backdrop-filter: blur(16px); margin-bottom: 36px;
+    }
+    .brand { font-weight: 800; font-size: 1.05rem; letter-spacing: -0.02em; }
+    nav { display: flex; gap: 18px; font-size: 0.92rem; font-weight: 600; }
+    .hero { text-align: center; padding: 36px 12px 44px; }
+    .pill {
+      display: inline-block; padding: 6px 14px; border-radius: 999px;
+      font-size: 0.78rem; font-weight: 700; letter-spacing: 0.06em;
+      background: rgba(16, 186, 133, 0.16); color: #5eead4;
+      border: 1px solid rgba(16, 186, 133, 0.35); margin-bottom: 16px;
+    }
+    h1 { font-size: clamp(2rem, 5vw, 3.1rem); line-height: 1.12; margin: 0 0 14px; letter-spacing: -0.03em; }
+    .lead { max-width: 640px; margin: 0 auto 26px; color: var(--muted); font-size: 1.06rem; }
+    .actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+    .btn {
+      display: inline-block; padding: 13px 22px; border-radius: 14px; font-weight: 700;
+      background: linear-gradient(135deg, var(--emerald), var(--teal)); color: #04150f;
+    }
+    .btn.secondary {
+      background: var(--glass-bg); color: var(--text); border: 1px solid var(--glass-border);
+    }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 16px; margin-top: 28px; }
+    .card {
+      padding: 20px; border-radius: var(--radius);
+      background: var(--glass-bg); border: 1px solid var(--glass-border);
+    }
+    .card h3 { margin: 0 0 8px; font-size: 1.04rem; }
+    .card p { margin: 0; color: var(--muted); font-size: 0.93rem; }
+    footer { text-align: center; margin-top: 52px; color: var(--muted); font-size: 0.88rem; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">PennyUp</div>
+      <nav>
+        <a href="#features">Features</a>
+        <a href="./privacy/">Privacy Policy</a>
+        <a href="./privacy/#support">Support</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <span class="pill">100% ON-DEVICE FINANCIAL DATA · BUILT FOR iOS</span>
+      <h1>Log expenses in 2 seconds.<br>Own your monthly salary cycle.</h1>
+      <p class="lead">Fast amount-first expense logging, custom salary-day totals, offline receipt camera OCR, recurring bills, multi-currency analytics, and Google Drive backups — built natively for iPhone and iPad.</p>
+      <div class="actions">
+        <a class="btn" href="./privacy/#support">Get Support</a>
+        <a class="btn secondary" href="./privacy/">Read Privacy Policy</a>
+      </div>
+    </section>
+
+    <section class="grid" id="features">
+      <div class="card">
+        <h3>Monthly Salary Day Cycles</h3>
+        <p>Pick any day of the month (1st–31st) as your salary day so Today, Analytics, and History calculate totals from payday to payday.</p>
+      </div>
+      <div class="card">
+        <h3>Offline Receipt Camera OCR</h3>
+        <p>Snap or choose a receipt photo to auto-fill total amount, merchant name, date, and category completely on-device using Apple Vision.</p>
+      </div>
+      <div class="card">
+        <h3>Recurring Bills &amp; Auto-Log</h3>
+        <p>Track rent, Wi-Fi, and subscriptions with due-date countdowns, automatic logging, and monthly fixed-cost summaries.</p>
+      </div>
+      <div class="card">
+        <h3>Google Drive &amp; Full Backups</h3>
+        <p>Back up and restore your complete ledger (JSON or CSV) via Google Drive, iCloud Drive, or Files with duplicate-safe Merge mode.</p>
+      </div>
+      <div class="card">
+        <h3>120+ Currencies &amp; 12 Languages</h3>
+        <p>Multi-currency spend breakdowns, live localized formatting, and full LTR &amp; RTL multilingual support.</p>
+      </div>
+      <div class="card">
+        <h3>Home Screen Widgets &amp; Siri</h3>
+        <p>1-tap Lock Screen and Home Screen widgets plus Siri Shortcuts to log expenses without even opening the app.</p>
+      </div>
+    </section>
+
+    <footer>
+      <a href="./privacy/">Privacy Policy</a> ·
+      <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use (Apple EULA)</a> ·
+      <a href="mailto:corplimitedai@gmail.com?subject=PennyUp%20iOS%20Support">corplimitedai@gmail.com</a>
+      <div style="margin-top:8px">&copy; 2026 CorplimitedAI</div>
+    </footer>
+  </div>
+</body>
+</html>
